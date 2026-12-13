@@ -1,12 +1,12 @@
 <div align="center">
 
-# Tumulto · Caos
+# Battle Falopa Simulator
 
 **¿Cuántas abuelas hacen falta para frenar a dos patos piratas?**
 
-[**▶ Jugar en el navegador**](https://tumulto-batallas-3d.fpiaggio.chatgpt.site/) · [Cómo jugar](#cómo-jugar) · [Correr en local](#correr-en-local)
+[**▶ Jugar en el navegador**](https://battle-falopa-simulator.fpiaggio.chatgpt.site/) · [Cómo jugar](#cómo-jugar) · [Correr en local](#correr-en-local)
 
-<a href="https://tumulto-batallas-3d.fpiaggio.chatgpt.site/"><img src="docs/ojotas.gif" width="800" alt="En Ojotas al abordaje, las abuelas lanzan sus chancletas contra los patos piratas"></a>
+<a href="https://battle-falopa-simulator.fpiaggio.chatgpt.site/"><img src="docs/ojotas.gif" width="800" alt="En Ojotas al abordaje, las abuelas lanzan sus chancletas contra los patos piratas"></a>
 
 *Ojotas al abordaje* · 9 abuelas contra 2 patos piratas
 
